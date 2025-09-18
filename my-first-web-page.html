@@ -1,0 +1,129 @@
+<!-- my-first-web-page.html -->
+<!-- File: my-first-web-page.html
+     Purpose: A simple web page showing username, course info and a footer with copyright.
+     Author: Alex Johnson
+     Due date: October 3, 2025
+-->
+
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+
+<html lang="en">
+<!-- Root element of the page; lang="en" helps accessibility and search engines -->
+
+<head>
+    <!-- Head section: metadata, title, and styles that do not display directly in the page content -->
+
+    <meta charset="utf-8" />
+    <!-- Declares the character encoding (UTF-8) so all text renders correctly -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Ensures proper responsive scaling on mobile devices -->
+
+    <title>My First Web Page</title>
+    <!-- The text shown on the browser tab; includes the username for clarity -->
+
+    <!-- Minimal internal CSS to make the page look tidy -->
+    <style>
+        /* Basic reset for body margins and font selection */
+        body {
+            margin: 0;                 /* Remove default browser margin */
+            font-family: Arial, sans-serif; /* Choose a readable sans-serif font */
+            line-height: 1.5;         /* Improve readability */
+            background: #fafafa;      /* Light neutral background */
+            color: #222;              /* Dark text color for contrast */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;        /* Allow footer to sit at page bottom */
+        }
+
+        header {
+            background: #2b7cff;      /* Header background color */
+            color: white;             /* Header text color */
+            padding: 1rem;            /* Space inside header */
+        }
+
+        main {
+            flex: 1;                  /* Fill remaining vertical space */
+            padding: 1.25rem;         /* Main content padding */
+            max-width: 900px;         /* Limit line length for readability */
+            margin: 0 auto;           /* Center main content horizontally */
+        }
+
+        .info {
+            background: white;        /* Card-like background */
+            border-radius: 8px;       /* Rounded corners */
+            padding: 1rem;            /* Inner spacing */
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08); /* Subtle shadow */
+        }
+
+        footer {
+            background: #f1f1f1;      /* Footer background */
+            padding: 0.75rem 1rem;    /* Footer padding */
+            text-align: center;       /* Center footer text */
+            font-size: 0.9rem;        /* Slightly smaller text */
+        }
+
+        .label {
+            font-weight: 600;         /* Emphasize labels */
+        }
+
+        /* Small screens: ensure padding is comfortable */
+        @media (max-width: 480px) {
+            header, main, footer { padding-left: 0.9rem; padding-right: 0.9rem; }
+        }
+    </style>
+</head>
+
+<body>
+<!-- Body contains everything visible on the page -->
+
+<header>
+    <!-- Page header / banner -->
+    <h1>Welcome to My First Web Page</h1>
+    <!-- Main heading shown prominently in the header -->
+</header>
+
+<main>
+    <!-- Main content area -->
+    <section class="info" aria-labelledby="course-heading">
+        <!-- A semantic section with a class for styling and ARIA link to the heading -->
+
+        <h2 id="course-heading">Student & Course Information</h2>
+        <!-- Subheading for the section; the id connects to aria-labelledby for accessibility -->
+
+        <p>
+            <span class="label">Username:</span>
+            <span>CCT1</span>
+        </p>
+        <!-- Displays the username (randomly selected) -->
+
+        <p>
+            <span class="label">Course name:</span>
+            <span>Introduction to Web Development</span>
+        </p>
+        <!-- Displays the course name -->
+
+        <p>
+            <span class="label">Course number & section:</span>
+            <span>IS117 - Section 001</span>
+        </p>
+        <!-- Displays course number and section -->
+
+        <hr />
+        <!-- A horizontal rule to separate the info from any extra notes -->
+
+        <p>
+            <em>Notes:</em> This page was created as a beginner HTML assignment and includes inline comments explaining each line.
+        </p>
+        <!-- Extra note to explain purpose -->
+    </section>
+</main>
+
+<footer>
+    <!-- Footer area that stays at the bottom of the page -->
+    <!-- © is the copyright symbol; replace "Alex Johnson" or the date as needed -->
+    &copy; 2025 Christopher Torres — Due: October 14, 2025
+</footer>
+</body>
+</html>
